@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feture Mall</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="">
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<style>
+    html,body,*{
+        font-family: "Playwrite NZ Basic", cursive;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    img, video{
+        max-width: 100%;
+        height: auto;
+    }
+    .pre-nav{
+        margin:0 0 12px 0;
+        padding: 15px;
+    }
+    .logo-nav{
+        margin: 5px 0;
+        width: 100%;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .logo-nav-img{
+        width: 70px;
+        margin: 0 0 8px 0;
+        display: block;
+    }
+    .a-links{
+        margin-top: 40px;
+    }
+    h5{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        display:flex;
+        justify-content:space-between;
+        align-items: center;
+        background-color: rgb(233, 231, 231);
+        overflow-x: hidden;
+    }
+    nav{
+        padding: 20px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 0 15px 15px 0;
+        height: 98vh;
+        width: 10%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        box-shadow: 0.5px 0.5px 1px white,1px 1px 1px rgb(202, 202, 202),1.5px 1.5px 1px rgb(177, 177, 177),2.0px 2.0px 1px rgb(148, 148, 148),2.5px 2.5px 1px rgb(119, 119, 119), 3px 3px 1px rgb(102, 102, 102),3.5px 3.5px 1px rgb(87, 87, 87),4px 4px 1px rgb(63, 63, 63),4.5px 4.5px 1px rgb(39, 39, 39),5px 5px 1px rgb(24, 24, 24);
+    }
+    .a-link{
+        color: rgb(0, 0, 0);
+        font-size: 1.05rem;
+        text-decoration: none;
+        font-weight: 2145;
+    }
+    .li_nav{
+        list-style: none;
+        margin-bottom:8px;
+    }
+    .nav-bottom{
+        margin-top: auto;
+        padding: 0;
+        display: block;
+    }
+    .button{
+        color: rgb(255, 255, 255);
+        background: linear-gradient(135deg,black,rgb(71, 71, 71),black);
+        text-decoration: none;
+        font-size: 1.0rem;
+        border: solid 3px black;
+        border-radius: 6px;
+        padding: 6px;
+        margin-top: 12px;
+    }
+    h4{
+        font-size: 15px;
+        font-weight: 0;
+        padding:0 15px 0 50px ;
+        font-style: none;
+    }
+    .container{
+        padding: 20px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 15px 15px 15px 15px;
+        height: 90vh;
+        margin-right: 50px;
+        width: 80%;
+        align-items: center;
+        text-align: center;
+        box-shadow: 0.5px 0.5px 1px white,1px 1px 1px rgb(202, 202, 202),1.5px 1.5px 1px rgb(177, 177, 177),2.0px 2.0px 1px rgb(148, 148, 148),2.5px 2.5px 1px rgb(119, 119, 119), 3px 3px 1px rgb(102, 102, 102),3.5px 3.5px 1px rgb(87, 87, 87),4px 4px 1px rgb(63, 63, 63),4.5px 4.5px 1px rgb(39, 39, 39),5px 5px 1px rgb(24, 24, 24);
+    }
+    .container2{
+        width: 100%;
+        height: 100%;
+        padding: 0 10px 0 0;
+        overflow-y: scroll;
+        overflow-x: hidden;
+    }
+    .pre-nav-bottom{
+        font-size: 0.7rem;
+    }
+    .slogin{
+        width: 800px;
+    }
+    .h1_sections{
+        font-size: 50px;
+    }
+    .Shops_stores{
+        width: 100%;
+        background: linear-gradient(135deg,rgb(26, 58, 42),rgb(36, 100, 92),rgb(26, 58, 42));
+        display:flex;
+        justify-content:space-between;
+        height: 500px;
+        align-items:center;
+        border-radius: 15px ;
+    }
+    .mall_informations{
+        width: 100%;
+        background: linear-gradient(135deg,black,rgb(56, 56, 56),black);
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        border-radius: 0 15px 15px 15px;
+    }
+    .mall_img_informations_1{
+        width: 100%;
+    }
+    .mall_img_informations_2{
+        width: 90%;
+    }
+    .mall_video_informations{
+        width: 100%;
+    }
+    .imgs_mall{
+        padding: 20px;
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .imgs_mall_1{
+        
+    }
+    .imgs_mall_2{
+        margin-top: 10px;
+    }
+    .imgs_mall_3{
+        width: 1595px;
+    }
+    .text_mall_informations{
+        text-align: start;
+        margin-right: 160px;
+    }
+    #h1_black{
+        color: white;
+    }
+    #pre_black{
+        color: white;
+    }
+    .sticky_section_word_informations{
+        display: block;
+        align-items: start;
+        text-align: start;
+        padding: 10px 0 0 0;
+    }
+    .h1_upper_text{
+        font-size: 30px;
+        border-radius: 15px 15px 0 0;
+        background: linear-gradient(135deg,black,rgb(21, 21, 21));
+        margin: 0 1150px 0 0;
+        padding: 7px 5px 5px 105px ;
+    }
+    .sticky_section_word_shops{
+        display: block;
+        align-items: start;
+        text-align: start;
+        padding: 10px 0 0 0;
+    }
+    .h1_upper_text_shops{
+        font-size: 30px;
+        border-radius: 15px 15px 0 0px;
+        background: linear-gradient(135deg,rgb(30, 63, 46),rgb(36, 100, 92));
+        margin: 0 600px 0 600px;
+        border-top: double 12px rgb(30, 63, 46);
+        border-right: double 10px rgb(30, 63, 46);
+        border-left: double 10px rgb(30, 63, 46);
+        padding: 7px 5px 5px 75px ;
+    }
+    .imgsshops{
+        width: 100%;
+        max-width: 880px;
+        display: grid;
+        grid-template-columns: 1fr 1.5fr 1.5fr 1fr;
+        grid-template-rows: 160px 160px;
+        gap: 15px;
+    }
+    .shops{
+        display:flex;
+        justify-content: space-between;
+        align-items:center;
+        padding:40px 20px 0px 20px;
+    }
+    .store{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        border-radius: 20px;
+    }
+    .store-devices{ grid-area: 1 / 1 / 2 / 2; }
+    .store-shoes{ grid-area: 2 / 1 / 3 / 2; }
+    .store-foods{ grid-area: 1 / 4 / 2 / 5; }
+    .store-home{ grid-area: 2 / 4 / 3 / 5; }
+    .store-clothes{ grid-area: 1 / 2 / 3 / 4; }
+    .textor{
+        height: 100%;
+        padding: 0 0 150px 0;
+        align-items: start;
+        text-align: start;
+    }
+    .sticky_section_word_stores{
+        display: block;
+        align-items: start;
+        text-align: start;
+        padding: 10px 0 0 0;
+    }
+    .h1_upper_text_store{
+        font-size: 30px;
+        margin: 0 0 0 1150px;
+        padding: 7px 5px 5px 105px ;
+    }
+    .dvices{
+        display: flex;
+        align-items: start;
+        justify-content: block;
+        padding: 20px;
+    }
+    .devices_container{
+        display: flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+    .text_shops{
+        color: white;
+        align-items: start;
+        display: block;
+        text-align: start;
+        padding: 0 000px 00px 50px;
+    }
+    .text_add_shops{
+        display: flex;
+        justify-content:space-between;
+    }
+    .devices_shop_img{
+        border-radius: 35px;
+    }
+    .add_imgs_text{
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        width: 30%;
+    }
+    .clothes_shop_h3{
+        font-size: 82.75px;
+        align-items: start;
+    }
+    .shop_devices_sore{
+        margin-top: 20px;
+    }
+    .h2_shops_sections_2{
+        font-size: 2rem;
+    }
+    .h3_shops_sections_2{
+        font-size: 1.7rem;
+        font-weight: 900;
+    }
+    .shop_devices_sore{
+        text-align: start;
+        border-radius: 12px 0 0 12px;
+        border-left: 3px solid white ;
+        color: white;
+        padding-left: 12px;
+    }
+    .clothes_shop_img{
+        border-radius:20px ;
+    }
+    .text_img_added{
+        margin-left: 30px;
+    }
+    .add_img_and_text_top{
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        margin: 150px 0 0 ;
+    }
+    .h1_pre_sections_clothes{
+        align-items: start;
+        text-align: start;
+        padding-top: 90px;
+    }
+    .sticky_section_word_foods{
+        text-align: center;
+        padding: 30px 0 20px 0;
+    }
+    .h1_upper_text_foods{
+        display: inline-block;
+        font-size: 26px;
+        border-radius: 50px;
+        background: linear-gradient(135deg,rgb(120, 46, 15),rgb(184, 92, 30));
+        margin: 0;
+        padding: 12px 45px;
+        color: white;
+        box-shadow: 5px 5px 0 rgb(80, 30, 8);
+    }
+    .Foods_store{
+        width: 100%;
+        background: linear-gradient(135deg,rgb(120, 46, 15),rgb(184, 92, 30),rgb(120, 46, 15));
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 40px 20px;
+        border-radius: 15px ;
+    }
+    .foods_hero{
+        color: white;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .foods_cards{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        width: 100%;
+    }
+    .foods_card{
+        background: white;
+        width: 240px;
+        border-radius: 22px 22px 22px 0;
+        padding: 16px;
+        text-align: center;
+        color: rgb(60, 30, 10);
+    }
+    .foods_card img{
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 16px 16px 16px 0;
+    }
+    .foods_card h3{
+        margin-top: 12px;
+        font-size: 1.1rem;
+    }
+    .foods_card p{
+        font-size: 0.8rem;
+        margin-top: 6px;
+        line-height: 1.4;
+    }
+    .sticky_section_word_home{
+        text-align: center;
+        padding: 30px 0 20px 0;
+    }
+    .h1_upper_text_home{
+        display: inline-block;
+        position: relative;
+        font-size: 26px;
+        background: linear-gradient(135deg,rgb(56, 46, 30),rgb(107, 91, 63));
+        color: white;
+        margin-left: 22px;
+        padding: 12px 40px 12px 25px;
+        border-radius: 0 30px 30px 0;
+    }
+    .h1_upper_text_home::before{
+        content:'';
+        position: absolute;
+        left: -22px;
+        top: 0;
+        width: 0;
+        height: 0;
+        border-top: 24px solid transparent;
+        border-bottom: 24px solid transparent;
+        border-right: 22px solid rgb(56, 46, 30);
+    }
+    .h1_upper_text_home::after{
+        content:'';
+        position: absolute;
+        left: 10px;
+        top: 50%;
+        width: 8px;
+        height: 8px;
+        background: white;
+        border-radius: 50%;
+        transform: translateY(-50%);
+    }
+    .Home_store{
+        width: 100%;
+        background: linear-gradient(135deg,rgb(56, 46, 30),rgb(107, 91, 63),rgb(56, 46, 30));
+        display: flex;
+        justify-content: space-between;
+        align-items: stretch;
+        height: auto;
+        padding: 30px;
+        gap: 30px;
+        border-radius: 15px ;
+    }
+    .home_image_col{
+        width: 45%;
+        display: flex;
+        align-items: center;
+    }
+    .home_main_img{
+        width: 100%;
+        border-radius: 0 40px 0 40px;
+    }
+    .home_text_col{
+        width: 50%;
+        color: white;
+        text-align: start;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .home_list_item{
+        border-left: 3px solid white;
+        padding-left: 15px;
+        margin-bottom: 22px;
+    }
+    .home_list_item h3{
+        font-size: 1.2rem;
+    }
+    .home_list_item p{
+        font-size: 0.85rem;
+        margin-top: 4px;
+        line-height: 1.5;
+    }
+    .sticky_section_word_security{
+        text-align: center;
+        padding: 30px 0 20px 0;
+    }
+    .h1_upper_text_security{
+        display: inline-block;
+        position: relative;
+        font-size: 24px;
+        background: linear-gradient(135deg,rgb(9, 32, 63),rgb(21, 74, 130));
+        margin: 0;
+        padding: 18px 45px 26px 45px;
+        color: white;
+        border-radius: 50% 50% 6px 6px / 45% 45% 8px 8px;
+    }
+    .h1_upper_text_security::after{
+        content:'';
+        position: absolute;
+        bottom: -14px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-width: 14px 24px 0 24px;
+        border-style: solid;
+        border-color: rgb(21, 74, 130) transparent transparent transparent;
+    }
+    .security_section{
+        width: 100%;
+        background: linear-gradient(135deg,rgb(9, 32, 63),rgb(21, 74, 130),rgb(9, 32, 63));
+        border-radius: 0 15px 15px 15px;
+        padding: 30px 20px;
+        margin-bottom: 20px;
+    }
+    .security_intro{
+        color: white;
+        text-align: start;
+        padding: 0 30px 20px 30px;
+    }
+    .security_intro pre{
+        margin-top: 10px;
+    }
+    .security_cards{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        padding: 0 30px;
+    }
+    .security_card{
+        background: white;
+        border-radius: 16px;
+        padding: 16px 20px;
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        box-shadow: 2px 2px 0 rgb(9, 32, 63);
+    }
+    .security_card_icon{
+        font-size: 1.1rem;
+        font-weight: 900;
+        color: white;
+        background: rgb(9, 32, 63);
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+    .security_card_title{
+        font-size: 1rem;
+        color: rgb(9, 32, 63);
+        margin-bottom: 6px;
+        font-weight: 900;
+    }
+    .security_card_text{
+        font-size: 0.85rem;
+        color: rgb(40,40,40);
+        line-height: 1.5;
+    }
+    .sticky_section_word_contact{
+        text-align: center;
+        padding: 30px 0 40px 0;
+    }
+    .h1_upper_text_contact{
+        display: inline-block;
+        position: relative;
+        font-size: 26px;
+        border-radius: 30px;
+        background: linear-gradient(135deg,black,rgb(56, 56, 56),black);
+        margin: 0;
+        padding: 14px 45px;
+        color: white;
+    }
+    .h1_upper_text_contact::after{
+        content:'';
+        position: absolute;
+        bottom: -12px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-width: 12px 10px 0 10px;
+        border-style: solid;
+        border-color: rgb(56, 56, 56) transparent transparent transparent;
+    }
+    .contact_section{
+        width: 70%;
+        margin-left: auto;
+        margin-right: auto;
+        background: white;
+        border: 3px solid black;
+        border-radius: 0 15px 15px 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: stretch;
+        padding: 30px;
+        margin-bottom: 20px;
+        gap: 30px;
+    }
+    .contact_info{
+        text-align: start;
+        width: 40%;
+    }
+    .contact_info p{
+        margin: 10px 0;
+        font-size: 0.9rem;
+    }
+    .contact_form{
+        width: 55%;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .contact_form input,
+    .contact_form textarea{
+        font-family: "Playwrite NZ Basic", cursive;
+        padding: 10px;
+        border-radius: 8px;
+        border: 2px solid black;
+        resize: none;
+    }
+    .contact_form button{
+        color: rgb(255, 255, 255);
+        background: linear-gradient(135deg,black,rgb(71, 71, 71),black);
+        border: solid 3px black;
+        border-radius: 6px;
+        padding: 10px;
+        font-family: "Playwrite NZ Basic", cursive;
+        cursor: pointer;
+        width: 160px;
+    }
+</style>
+<body>
+    <nav>
+        <div class="logo-nav">
+            <img class="logo-nav-img" src="0317deed-5f22-4b0d-986a-d98adcc848e3.png" alt="">
+            <div class="class-nav">
+                <h4>Welcome</h4>
+                <pre class="pre-nav">
+To Our Feture Mall
+                <pre>
+            </div>
+        </div>
+        <div class="a-links">
+            <li class="li_nav"><a class="a-link" href="#home">Home</a></li>
+            <li class="li_nav"><a class="a-link" href="#informations">Informations</a></li>
+            <li class="li_nav"><a class="a-link" href="#storess">Stores</a></li>
+            <li class="li_nav"><a class="a-link" href="#Shops">Devices</a></li>
+            <li class="li_nav"><a class="a-link" href="#clothes">Clothes</a></li>
+            <li class="li_nav"><a class="a-link" href="#foodsstore">Food Court</a></li>
+            <li class="li_nav"><a class="a-link" href="#homestore">Home & Living</a></li>
+            <li class="li_nav"><a class="a-link" href="#security">Security</a></li>
+            <li class="li_nav"><a class="a-link" href="#contact">Contact Us</a></li>
+        </div>
+        <div class="nav-bottom">
+            <pre class="pre-nav-bottom">
+                <h3>Follow Our Rules</h3>
+ Follow Our Rules Step By Step
+TakeCare While Garbbing The Bags
+ Don't Smoke When In The Mall
+  Don't Run At The Hallways 
+                
+            </pre>
+
+            
+        </div>
+        <a class="button" href="">Back Up</a>
+    </nav>
+    <div class="container">
+        <div class="container2">
+            <div id="home" class="Home">
+                <div class="img">
+                    <img src="6dcc9b7f-8cdc-4e13-bd2d-c23cefbe3f00.png" alt="" class="slogin">
+                </div>
+                <div id="informations" class="text">
+                    <pre class="pre-nav">
+<h1>Welcome</h1>To Our Feture Mall Let's Show You Our Mall Spaces One By One
+                <pre>
+                </div>
+            </div>
+            <div  class="sticky_section_word_informations">
+                <h1 id="h1_black" class="h1_upper_text">
+                    Future Point Mall
+                </h1>
+            </div>
+            <div class="mall_informations">
+                <div class="imgs_mall">
+                    <div class="video_add_img_img_mall">
+                        <div class="imgs_mall_1">
+                        <video src="15514984_1920_1080_30fps.mp4" class="mall_video_informations" autoplay muted loop playsinline>
+                            <source src="video.mp4" type="video/mp4">
+                            <source src="video.webm" type="video/webm">
+                            <source src="video.ogv" type="video/ogg">
+                            Your browser doen't support this video 
+                        </video>                        
+                    </div>
+                        <div class="imgs_mall_2">
+                            <img class="mall_img_informations_1" src="download (4).jpg" alt="" class="img_mall_1">
+                        </div>
+                    </div>
+                    <div class="imgs_mall_3">
+                        <img class="mall_img_informations_2" src="download (6).jpg" alt="" class="img_mall_3">
+                    </div>
+                </div>
+                <div class="text_mall_informations">
+                    <div class="h1_upper">
+                        <h1 class="h1_sections" id="h1_black">
+                            Mall Informations
+                        </h1>
+                    </div>
+                    <pre id="pre_black">
+Future Point Mall Is The Newest And Biggest Shopping Destination In Town
+We Bring Together Over 50 Stores Under One Roof
+From Fashion And Electronics To Food And Home Essentials
+Our Spaces Are Designed To Be Comfortable, Clean, And Easy To Move Around
+Come Explore Every Corner Of Our Mall And Discover What's New Today
+                    </pre>
+                    <a href="" class="button">Let's Shopping !</a>
+                </div>
+            </div>
+            <div id="storess" class="text_mall_store">
+                    <div class="h1_upper_text_store">
+                        <h1 class="h1_sections">
+                            Stores
+                        </h1>
+                    </div>
+                </div>
+            <div class="Shops">
+                
+                <div class="shops">
+                    <div class="textor">
+                        <h1 class="h1_sections">Mall Stores</h1>
+                        <pre>
+Check Our New Stores And See Our New Things At Our Mall
+At Every Store In Our Future Mall
+You Will Find Anything You Want At Our Mall
+We Still Trying To Improving Our Mall 
+To Cover All New Things And Be The Main Point Of The Futuer
+                        </pre>
+                        <h2 class="h2_shops_sections_2">
+                            Stores Discount
+                        </h2>
+                        <pre>
+Every Shop At The Mall Some Of Our
+Will Has A Discount For Our New Visitors Of Our Mall Only 
+And Discount Up Of 30% On All Of The Things
+                        </pre>
+                        <h3 class="h3_shops_sections_2">
+                            Stores Improving
+                        </h3>
+                        <pre>
+We Improved Our Stores And Putting Many Future Tools
+To Help Our New Visitors To Buy The Things 
+And Add Many New Fetures  
+                        </pre>
+                    </div>
+                    <div class="imgsshops">
+                        <div class="store-devices">
+                            <img src="dvices 1.avif" alt="" class="store">
+                        </div>
+                        <div class="store-shoes">
+                            <img src="shooses 1.jpg" alt="" class="store">
+                        </div>
+                        <div class="store-foods">
+                            <img src="foods 3.jpg" alt="" class="store">
+                        </div>
+                        <div class="store-home">
+                            <img src="Home 1.jpg" alt="" class="store">
+                        </div>
+                        <div class="store-clothes">
+                            <img id="clothes_store1" src="clothes 1.jpg" alt="" class="store">
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+            <div id="Shops" class="sticky_section_word_shops">
+                <h1 id="h1_black" class="h1_upper_text_shops">
+                    Future Point Mall
+                </h1>
+            </div>
+            <div class="Shops_stores">
+                <div class="dvices">
+                    <div class="devices_container">
+                        <div class="devices_img">
+                            <img src="dvices 2.jpg" alt="" class="devices_shop_img">
+                            <h1 class="shop_devices_sore">The Futrue</h1> 
+                        </div>
+                        <div class="text_shops">
+                            <div class="text_add_shops">
+                                <div class="1">
+                                    <h1>Devices</h1>
+                                    <pre>
+            Check Our Smart Devices 
+            New Technology With New Fetures 
+            More Smothly And More Helpful And Useful
+            In Our Futuer Mall You Will Find Your 
+            Futuer Point In Our Mall 
+                                    </pre>
+                                </div>
+                                <div class="2">
+                                        <h1>Smart Phones</h1>
+                                    <pre>
+            You Will Find A Smart Phones
+            With New Fetures And More Comfortable 
+            Like Iphone Sumsong And Many
+                                    </pre>
+                                </div>
+                            </div>
+                            <div class="text_add_shops">
+                                <div class="1">
+                                    <h1>Smart TV</h1>
+                                    <pre>
+            You Can Check The New TVs In Our Mall
+            With New Improving In TV Fetures
+            And It's So Hard To Broken The TV
+            And The TV Colors Are So Cool
+            Now Go Check The TV New Fetures 
+                                    </pre>
+                                </div>
+                                <div class="2">
+                                        <h1>Accessories</h1>
+                                    <pre>
+            Complete Your Setup With Chargers, Cases, And Cables
+            All From Trusted And Reliable Brands
+            Everything You Need In One Visit
+                                    </pre>
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                
+            </div>
+            <div class="down_Sticky_bar_stores"></div>
+            <div id="clothes" class="shooses">
+                <div class="add_img_and_text_top">
+                    <div class="add_imgs_text">
+                            <img src="clothes 2.jpg" alt="" class="clothes_shop_img">
+                            <div class="text_img_added">
+                                <h3 class="clothes_shop_h3">Clothes Shop</h3>
+                                <img src="clothes 3.jpg" class="clothes_shop_img" alt="">
+                            </div>
+                    </div>
+                    <div class="h1_pre_sections_clothes">
+                        <h1 class="h1_sections">
+                            Welcome To Our Clothes Shop
+                        </h1>
+                        <pre>
+Find The Latest Fashion For Men, Women, And Kids All In One Place
+New Collections Arrive Every Season With Styles For Every Taste
+Our Staff Is Always Ready To Help You Find The Perfect Fit
+                        </pre>
+                        <h1 class="h1_sections">
+                            Quality You Can Trust
+                        </h1>
+                        <pre>
+Every Piece Is Chosen For Its Comfort, Fabric, And Long Lasting Quality
+We Also Offer Easy Returns And Free Fitting Sessions
+                        </pre>
+                    </div>
+                </div>
+                    
+                    
+                    
+                    <div class="text_shops">
+                        <div class="text_add_shops">
+                            <div class="1">
+                                <h1>Men's Wear</h1>
+                                <pre>
+        Casual And Formal Outfits For Every Occasion
+        From Everyday Basics To Sharp Office Looks
+        New Arrivals Every Week
+                                </pre>
+                            </div>
+                            <div class="2">
+                                    <h1>Women's Wear</h1>
+                                <pre>
+        A Wide Range Of Styles For Every Taste
+        Dresses, Casual Wear, And Formal Pieces
+        Sized To Fit Comfortably
+                                </pre>
+                            </div>
+                        </div>
+                        <div class="text_add_shops">
+                            <div class="1">
+                                <h1>Kids' Wear</h1>
+                                <pre>
+        Comfortable And Durable Clothes For Kids Of All Ages
+        Fun Designs Made For Play And School
+        Easy To Wash And Long Lasting
+                                </pre>
+                            </div>
+                            <div class="2">
+                                    <h1>Accessories</h1>
+                                <pre>
+        Bags, Belts, And Shoes To Complete Any Look
+        Carefully Picked To Match Our Latest Collections
+                                </pre>
+                            </div>
+                        </div>
+                        
+                    </div>
+            </div>
+            <div class="sticky_section_word_foods">
+                <h1 id="foodsstore" class="h1_upper_text_foods">
+                    Food Court
+                </h1>
+            </div>
+            <div class="Foods_store">
+                <div class="foods_hero">
+                    <h1 class="h1_sections">Food Court</h1>
+                    <pre>Taste The Best Meals In Our Mall</pre>
+                </div>
+                <div class="foods_cards">
+                    <div class="foods_card">
+                        <img src="foods 3.jpg" alt="">
+                        <h3>Restaurants</h3>
+                        <p>From Fast Food To Fine Dining, Every Restaurant Is Picked With Care</p>
+                    </div>
+                    <div class="foods_card">
+                        <img src="foods 1.jpg" alt="">
+                        <h3>Cafes</h3>
+                        <p>Fresh Coffee And Sweet Deserts In A Calm Corner To Rest While Shopping</p>
+                    </div>
+                    <div class="foods_card">
+                        <img src="foods 2.webp" alt="">
+                        <h3>Fast Food</h3>
+                        <p>Quick And Tasty Meals For Busy Days, Grab A Bite And Keep Shopping</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sticky_section_word_home">
+                <h1 id="homestore" class="h1_upper_text_home">
+                    Home & Living
+                </h1>
+            </div>
+            <div class="Home_store">
+                <div class="home_image_col">
+                    <img src="Home 1.jpg" alt="" class="home_main_img">
+                </div>
+                <div class="home_text_col">
+                    <h1 class="h1_sections" style="color:white;">Home & Living</h1>
+                    <div class="home_list_item">
+                        <h3>Furniture</h3>
+                        <p>Simple And Comfortable Furniture For Every Room In Your House</p>
+                    </div>
+                    <div class="home_list_item">
+                        <h3>Decoration</h3>
+                        <p>Give Your Home A New Look With Our Calm And Basic Decoration Pieces</p>
+                    </div>
+                    <div class="home_list_item">
+                        <h3>Kitchen Tools</h3>
+                        <p>Everything You Need In Your Kitchen, From Simple Tools To Full Sets</p>
+                    </div>
+                    <div class="home_list_item">
+                        <h3>Lighting</h3>
+                        <p>Warm And Clean Lighting For Your Home In Many Shapes And Sizes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="sticky_section_word_security">
+                <h1 id="security" class="h1_upper_text_security">
+                    Mall Security
+                </h1>
+            </div>
+            <div class="security_section">
+                <div class="security_intro">
+                    <h1 class="h1_sections" style="color:white;">Your Safety Is Our Priority</h1>
+                    <pre>
+At Future Mall, We Work Every Day To Keep Our Visitors And Staff Safe
+Our Security Team Watches Over The Mall Around The Clock
+Here Are Some Simple Tips To Help You Stay Protected While You Shop
+                    </pre>
+                </div>
+                <div class="security_cards">
+                    <div class="security_card">
+                        <div class="security_card_icon">01</div>
+                        <div class="security_card_text_wrap">
+                            <div class="security_card_title">24/7 Security Team</div>
+                            <div class="security_card_text">Trained guards and CCTV cameras cover every hallway and entrance, day and night.</div>
+                        </div>
+                    </div>
+                    <div class="security_card">
+                        <div class="security_card_icon">02</div>
+                        <div class="security_card_text_wrap">
+                            <div class="security_card_title">Verify Before You Trust</div>
+                            <div class="security_card_text">Always confirm any call, message, or offer claiming to be from the mall through our official channels.</div>
+                        </div>
+                    </div>
+                    <div class="security_card">
+                        <div class="security_card_icon">03</div>
+                        <div class="security_card_text_wrap">
+                            <div class="security_card_title">Keep Your Data Private</div>
+                            <div class="security_card_text">We never ask for your password, PIN, or card details. Do not share them with anyone, even staff.</div>
+                        </div>
+                    </div>
+                    <div class="security_card">
+                        <div class="security_card_icon">04</div>
+                        <div class="security_card_text_wrap">
+                            <div class="security_card_title">Trusted Wi-Fi Only</div>
+                            <div class="security_card_text">Connect only to the official Future Mall Wi-Fi network and avoid unknown open networks.</div>
+                        </div>
+                    </div>
+                    <div class="security_card">
+                        <div class="security_card_icon">05</div>
+                        <div class="security_card_text_wrap">
+                            <div class="security_card_title">Protect Your Card</div>
+                            <div class="security_card_text">Keep your payment card in a safe place and cover the keypad when entering your PIN.</div>
+                        </div>
+                    </div>
+                    <div class="security_card">
+                        <div class="security_card_icon">06</div>
+                        <div class="security_card_text_wrap">
+                            <div class="security_card_title">Report Anything Unusual</div>
+                            <div class="security_card_text">If you notice suspicious behavior or an unattended bag, tell the nearest staff member right away.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="sticky_section_word_contact">
+                <h1 id="contact" class="h1_upper_text_contact">
+                    Contact Us
+                </h1>
+            </div>
+            <div class="contact_section">
+                <div class="contact_info">
+                    <h1 class="h1_sections">Support</h1>
+                    <pre>
+Got A Question Or Need Help
+Our Support Team Is Ready For You
+                    </pre>
+                    <p><strong>Address:</strong> Future Point Mall, Main Street, Cairo</p>
+                    <p><strong>Phone:</strong> 05105610566555151</p>
+                    <p><strong>Email:</strong> support@futuremall.com</p>
+                    <p><strong>Hours:</strong> Open Daily 10:00 AM - 12:00 AM</p>
+                </div>
+                <form class="contact_form" action="mailto:support@futuremall.com" method="post" enctype="text/plain">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="5" placeholder="How Can We Help You"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
